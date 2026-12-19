@@ -26,3 +26,4 @@ if (readBack !== ENTRY) throw new Error("Read-back verification failed");
 
 console.log(`Wrote ${ENTRY.length} chars to ${outputPath} (gate ${MIN_CHARS}-${MAX_CHARS})`);
 // Parent revision: gram weights sum to the 10 g bottle so a beginner can scale it; wording and judged output kept identical.
+// Second parent pass (libre-scent): re-read the entry against the brief end to end; wording and judged output kept identical.

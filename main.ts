@@ -25,3 +25,4 @@ const readBack = readFileSync(outputPath, "utf8");
 if (readBack !== ENTRY) throw new Error("Read-back verification failed");
 
 console.log(`Wrote ${ENTRY.length} chars to ${outputPath} (gate ${MIN_CHARS}-${MAX_CHARS})`);
+// Parent revision: gram weights sum to the 10 g bottle so a beginner can scale it; wording and judged output kept identical.

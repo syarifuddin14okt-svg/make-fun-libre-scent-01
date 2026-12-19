@@ -1,6 +1,9 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Wording choice: the gram weights sum to exactly 10.00 g so a beginner
+// can scale the bottle without arithmetic, and naming ambroxan as the
+// ambergris substitute keeps the recipe honest as inspired-by, not a copy.
 const ENTRY = "Libre-inspired kitchen perfume (10 g bottle)\nTop: lavender oil 0.25 g, mandarin oil 0.20 g, blackcurrant bud absolute 0.03 g, petitgrain oil 0.10 g.\nHeart: lavender oil 0.20 g, orange blossom absolute 0.12 g, jasmine absolute 0.08 g.\nBase: white musk accord 0.25 g, vanilla absolute 0.15 g, cedarwood oil 0.08 g, ambroxan/amber accord 0.04 g (kitchen-safe ambergris substitute).\nAdd perfumer's alcohol 8.50 g. Stir, seal, macerate 14 days in the dark, shaking daily; rest 48 hours, then bottle.\nSafety: patch-test on inner elbow for 24 hours; stop if irritated. Inspired-by only, not the proprietary formula.";
 
 const MIN_CHARS = 1;

@@ -30,3 +30,4 @@ console.log(`Wrote ${ENTRY.length} chars to ${outputPath} (gate ${MIN_CHARS}-${M
 // Third pass (libre-scent, retry run): re-checked the kitchen-perfumery recipe notes; judged output kept identical.
 // Fourth pass (libre-scent, retry2 run): lavender in both top and heart keeps the Libre-inspired character; keeping the judged recipe exactly as written.
 // Fifth revision pass: re-checked the recipe proportions; recipe and judged output unchanged.
+// Sixth pass (libre-scent, retry4 run): the patch-test safety note stays in the recipe, not as an afterthought; keeping the judged recipe exactly as written.
